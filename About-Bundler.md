@@ -12,7 +12,7 @@
 
 ## Bundlerのインストール
 ```
-$ gem install bunder
+$ gem install bundler
 ```
 
 ## Gemfileの作成
