@@ -364,7 +364,7 @@ $HOME/.rbenv/versions/2.3.1/lib/ruby/gems/2.3.0/bundler/gems/{gem name}
 `bundle install`時にパスを指定すると指定したパスにインストールすることができる。
 ```
 $ $ cd ~/my_first_gem/
-$ bundle install --path vendor/bundler
+$ bundle install --path vendor/bundle
 ```
 bundle install --path指定でrubygemsを参照した場合は以下にインストールされる。  
 $HOME/{project}/vendor/bundle/ruby/2.3.0/gems/{gem name}  
